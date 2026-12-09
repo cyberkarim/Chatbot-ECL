@@ -177,4 +177,4 @@ Aucune métrique automatique ne convenait, car le LLM peut formuler une même r�
 
 ---
 
-📄 Le rapport complet du projet est disponible dans `Rapport_CHATBOT.pdf`.
+
